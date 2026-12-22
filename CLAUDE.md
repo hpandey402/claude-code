@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-A small Angular 18 sandbox ("Try it yourself - Change Detection") for experimenting with change detection and, later, Angular signals. It is a single standalone-component app with no routing, services, or tests yet. The whole app lives in `src/app/app.component.*`.
+A small Angular 18 sandbox ("Try it yourself - Change Detection") for experimenting with change detection and, later, Angular signals. It is a standalone-component app with no routing, services, or tests yet. The change detection demo lives in `src/app/app.component.*`. `src/app/landing/landing.component.*` is a static intro/hero section rendered above it. Shared design tokens (CSS variables) are in `src/styles.scss`.
 
 ## Commands
 

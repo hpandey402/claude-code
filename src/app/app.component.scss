@@ -1,30 +1,77 @@
 .demo {
   max-width: 960px;
   margin: 0 auto;
-  padding: 1.5rem;
-  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
-  border-top: 1px solid #e4e7eb;
+  padding: 1.5rem 1.5rem 4rem;
 
-  h1 {
-    font-size: 1.5rem;
+  .card {
+    padding: 2rem;
+    text-align: center;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
   }
 
-  h2 {
+  .label {
+    margin: 0 0 1rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-subtle);
+  }
+
+  .counter {
+    margin: 0 0 0.5rem;
+    font-size: 1.75rem;
+
+    .value {
+      font-family: var(--mono);
+      font-variant-numeric: tabular-nums;
+      color: var(--accent);
+    }
+  }
+
+  .calculated {
+    margin: 0 0 1.5rem;
     font-size: 1.1rem;
     font-weight: 400;
-    color: #616e7c;
+    color: var(--text-muted);
+  }
+
+  code {
+    padding: 0.1rem 0.4rem;
+    font-family: var(--mono);
+    font-size: 0.9em;
+    background: var(--accent-soft);
+    border-radius: 4px;
   }
 
   button {
-    padding: 0.5rem 1rem;
-    font-size: 0.95rem;
-    border: 1px solid #9aa5b1;
-    border-radius: 6px;
-    background: #fff;
+    padding: 0.65rem 1.5rem;
+    font: inherit;
+    font-weight: 600;
+    color: var(--accent-contrast);
+    background: var(--accent);
+    border: 0;
+    border-radius: 8px;
     cursor: pointer;
+    transition: filter 0.15s ease, transform 0.1s ease;
 
     &:hover {
-      background: #f5f7fa;
+      filter: brightness(1.1);
     }
+
+    &:active {
+      transform: scale(0.98);
+    }
+  }
+
+  .note {
+    max-width: 34rem;
+    margin: 1.5rem auto 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--text-muted);
   }
 }

@@ -1,7 +1,14 @@
 <app-landing />
 
 <section class="demo">
-  <h1>Counter = {{counter}}</h1>
-  <h2>The calculated value is: {{calculateValue()}}</h2>
-  <button (mousemove)="onMouseMove()">on mouse move</button>
+  <div class="card">
+    <p class="label">Live counter demo</p>
+    <h1 class="counter">Counter = <span class="value">{{counter}}</span></h1>
+    <h2 class="calculated">The calculated value is: <code>{{calculateValue()}}</code></h2>
+    <button (mousemove)="onMouseMove()">on mouse move</button>
+    <p class="note">
+      The counter ticks every second, but this <code>OnPush</code> view only refreshes
+      when an event fires. Move the mouse over the button, then check the console.
+    </p>
+  </div>
 </section>
